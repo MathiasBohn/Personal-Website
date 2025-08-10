@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mathias Bohn - Super cool developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Mathias Bohn</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/MathiasBohn" target="_blank">GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m Mathias Bohn, a totally new developer focused on building JavaScript Calculators, because they are awesome.
+      I enjoy building applications and software but not really websites. Sorry.
+    </p>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>Current languages: JavaScript, HTML, CSS</li>
+      <li>Future languages: Python, SQL, etc.</li>
+      <li>Collaboration: Git/GitHub, readable code, incremental commits</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+    <div class="project-card">
+    <h3>JavaScript Calculator</h3>
+    <img src="https://fastly.picsum.photos/id/237/200/300.jpg?hmac=TmmQSbShHz9CdQm0NkEjx1Dyh_Y984R9LpNrpvH2D_U" alt="This is a picture of a dog, but I like it better" width="200" height="300">
+    <p>This is a picture of a dog, but I like it better.</p>
+    <p>
+      A really cool calculator that performs addition, subtraction, multiplication, and division on two numbers.
+      It keeps a calculation history so you can see your previous operations.
+    </p>
+    <a href="https://github.com/MathiasBohn/JavaScript-Calculator" target="_blank">View on GitHub</a>
+   </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li><a href="https://github.com/MathiasBohn" target="_blank">GitHub: @MathiasBohn</a></li>
+      <li><a href="https://www.linkedin.com/in/mathiasbohn/" target="_blank">LinkedIn: /in/mathiasbohn</a></li>
+      <li><a href="mailto:mathias.bohn@sony.com">mathias.bohn@sony.com</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Mathias Bohn. All rights reserved.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
